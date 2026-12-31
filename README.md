@@ -4,12 +4,14 @@ Yu-Gi-Oh! TCG rulings from the Goat Format era (up to September 2005), converted
 
 ## Official documents
 
-| Date | Document | Source |
-| --- | --- | --- |
-| 2003-06-11 | [Yu-Gi-Oh! Tournament Card Ruling](ude/2003-06-11-tournament-card-rulings.md) | [Original](https://retrotcgs.weebly.com/uploads/2/1/1/1/21110884/tourneyrules.pdf) |
-| 2004-04-03 | [The Netrep Files 4.0 – UDE Netrep Rulings Main File](netrep/2004-04-03-netrep-4.0.md) | [Original](https://retrotcgs.weebly.com/uploads/2/1/1/1/21110884/netrep4.pdf) |
-| 2004-04-30 | [The Netrep Files 4.4 – Ruling Supplemental File](netrep/2004-04-30-netrep-4.4.md) | [Original](https://retrotcgs.weebly.com/uploads/2/1/1/1/21110884/netrep44.pdf) |
-| 2005-10 | [UDE FAQ Card Rulings](ude/2005-10-faq-card-rulings.md) | [Original](http://web.archive.org/web/20051026164350/http://www.upperdeckentertainment.com/yugioh/en/faq_card_rulings.aspx) |
+| Date | Document | PDF | Source |
+| --- | --- | --- | --- |
+| 2003-06-11 | [Yu-Gi-Oh! Tournament Card Ruling](ude/2003-06-11-tournament-card-rulings.md) | [PDF](ude/2003-06-11-tournament-card-rulings.pdf) | [Original](https://retrotcgs.weebly.com/uploads/2/1/1/1/21110884/tourneyrules.pdf) |
+| 2004-04-03 | [The Netrep Files 4.0 – UDE Netrep Rulings Main File](netrep/2004-04-03-netrep-4.0.md) | [PDF](netrep/2004-04-03-netrep-4.0.pdf) | [Original](https://retrotcgs.weebly.com/uploads/2/1/1/1/21110884/netrep4.pdf) |
+| 2004-04-30 | [The Netrep Files 4.4 – Ruling Supplemental File](netrep/2004-04-30-netrep-4.4.md) | [PDF](netrep/2004-04-30-netrep-4.4.pdf) | [Original](https://retrotcgs.weebly.com/uploads/2/1/1/1/21110884/netrep44.pdf) |
+| 2005-10 | [UDE FAQ Card Rulings](ude/2005-10-faq-card-rulings.md) | – | [Original](http://web.archive.org/web/20051026164350/http://www.upperdeckentertainment.com/yugioh/en/faq_card_rulings.aspx) |
+
+The PDFs are the unmodified original files. The UDE FAQ was a web page, so there is no PDF of it.
 
 ## Judge list
 
